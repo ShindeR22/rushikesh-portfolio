@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, sans-serif;
+  color-scheme: dark;
+  background: #080b14;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+section[id] {
+  scroll-margin-top: 85px;
+}
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
